@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project provides a Python interface for running the `bhansalisoft/linkedin-number-scraper` Apify Actor. The Actor searches for contact numbers using a keyword and related search settings. The wrapper waits for the run to finish, retrieves its dataset, and saves the returned records to JSON.
+This project provides a Python interface for running the [bhansalisoft/linkedin-number-scraper](https://apify.com/bhansalisoft/linkedin-number-scraper) Apify Actor. The Actor searches for contact numbers using a keyword and related search settings. The wrapper waits for the run to finish, retrieves its dataset, and saves the returned records to JSON.
 
 ### Features
 
-- Run the `bhansalisoft/linkedin-number-scraper` Apify Actor.
+- Run the [bhansalisoft/linkedin-number-scraper](https://apify.com/bhansalisoft/linkedin-number-scraper) Apify Actor.
 - Pass a search keyword and optional location.
 - Configure social network, country calling code, and WhatsApp-number preference.
 - Set the result limit and Apify Proxy option.
@@ -34,7 +34,7 @@ This project provides a Python interface for running the `bhansalisoft/linkedin-
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/linkedin_number_scraper.git
+git clone https://github.com/anneapaa56/linkedin_number_scraper.git
 cd linkedin_number_scraper
 ```
 
